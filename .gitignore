@@ -1,0 +1,11 @@
+# Forbid all then reauthorize.
+*
+!ex*/
+!ex*/*.py
+!*.py
+!alchemy/
+!.gitignore
+!.env.example
+!poetry.lock
+!requirements.txt
+!pyproject.toml
