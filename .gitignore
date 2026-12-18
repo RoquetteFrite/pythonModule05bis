@@ -5,7 +5,7 @@
 !*.py
 !alchemy/
 !alchemy/grimoire/
-!alchemy/transmutation
+!alchemy/transmutation/
 !.gitignore
 !.env.example
 !poetry.lock
