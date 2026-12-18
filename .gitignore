@@ -4,6 +4,8 @@
 !ex*/*.py
 !*.py
 !alchemy/
+!alchemy/grimoire/
+!alchemy/transmutation
 !.gitignore
 !.env.example
 !poetry.lock
